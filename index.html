@@ -1,0 +1,28 @@
+<parameter name="content"><!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لیست کارها</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+<h1>📝 لیست کارها</h1>
+
+<div class="input-area">
+<input type="text" id="taskInput" placeholder="کار جدید را بنویسید..." />
+<button id="addBtn">افزودن</button>
+</div>
+
+<ul id="taskList"></ul>
+
+<div class="footer" id="footer" style="display:none;">
+<span id="remaining"></span>
+<button id="clearDone">حذف انجام‌شده‌ها</button>
+</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
